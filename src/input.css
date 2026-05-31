@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* @theme {
+  --shadow-sifat: 0 11px 55px rgba(163, 109, 98, 1); 
+} */
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1rm; 
+}
+
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 67.625rem;
+
+  --color-primary: #FFA62B;
+  --color-heading: #252b42;
+  --color-text: #737373;
+}
+
+@layer utilities{
+  .btn-primary{
+   @play py-2.5 px-9 rounded-full border-white text-[20px] text-white cursor-pointer bg-primary hover:bg-white hover:text-primary
+  }
+}
